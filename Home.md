@@ -23,23 +23,24 @@ height=500px/>
 
 Axosoft's Git Kraken, Glo Boards, and Timeline are useful tools for managing a developer team. 
 
-### [GitKraken Client]
+### [GitKraken Client][1]
 
 Git Kraken itself is a git GUI tool which allows the user to see branches, tags, and commits in a layed-out fashion, making workflow simpler to understand and visualize. On top of this, the Git Kraken client comes with a diff tool for handeling merge conflicts.
 
-[Link to Git Kraken git-client][1]
-
-### [Glo Boards]
+### [Glo Boards][2]
 
 Glo Boards is a great tool for managing and tracking issues, as well as setting up a system for managing a SCRUM team.
 
-[Link to Glo Boards][2]
+### [Timelines][3]
+
+GitKraken Timelines are a way to track milestones which (I believe) can be used to create a burndown chart
 
 
 
 
 [1]: https://www.gitkraken.com/git-client
 [2]: https://www.gitkraken.com/glo
+[3]: https://www.gitkraken.com/timelines
 
 
 
