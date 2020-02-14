@@ -16,7 +16,7 @@ When a new feature is desired, a feature branch is created, based off the most r
 
 Once the project is ready for an initial release, release branches can be created. If alpha, beta, and full-release branches are desired, this is fine.
 
-<img src="doc/git-branch-model.png"
+<img src="https://nvie.com/img/git-model@2x.png"
 height=500px/>
 
 ## Git Kraken, Glo Boards, and Timeline
