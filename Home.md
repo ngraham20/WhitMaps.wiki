@@ -35,12 +35,16 @@ Glo Boards is a great tool for managing and tracking issues, as well as setting 
 
 GitKraken Timelines are a way to track milestones which (I believe) can be used to create a burndown chart
 
+### [Repo Badges][4]
+
+It seems like there are many different options for automating testing scripts and code coverage reports, which can be linked to in the README.md file in order to display the build status and code coverage of our project from an immediately noticeable location.
 
 
 
 [1]: https://www.gitkraken.com/git-client
 [2]: https://www.gitkraken.com/glo
 [3]: https://www.gitkraken.com/timelines
+[4]: https://github.com/dwyl/repo-badges
 
 
 
