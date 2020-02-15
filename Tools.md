@@ -39,4 +39,4 @@ Travis Continuous Integration is an online web server which will automate build 
 [3]: https://www.gitkraken.com/timelines
 [4]: https://github.com/dwyl/repo-badges
 [5]: https://github.com/radekstepan/burnchart
-[6]: https://travis-ci.com/
+[6]: https://travis-ci.org/
