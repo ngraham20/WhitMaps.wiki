@@ -39,12 +39,22 @@ GitKraken Timelines are a way to track milestones which (I believe) can be used 
 
 It seems like there are many different options for automating testing scripts and code coverage reports, which can be linked to in the README.md file in order to display the build status and code coverage of our project from an immediately noticeable location.
 
+### [Burndown Chart][5]
+
+This is a repo I found which containes a web client to generate a burndown chart from milestones in GitHub
+
+### [Travis CI][6]
+
+Travis Continuous Integration is an online web server which will automate build and test processes for free for open-source software. Travis is user friendly and quick to set up, making it perfect for a startup or private use.
+
 
 
 [1]: https://www.gitkraken.com/git-client
 [2]: https://www.gitkraken.com/glo
 [3]: https://www.gitkraken.com/timelines
 [4]: https://github.com/dwyl/repo-badges
+[5]: https://github.com/radekstepan/burnchart
+[6]: https://travis-ci.com/
 
 
 
