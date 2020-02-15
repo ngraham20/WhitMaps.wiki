@@ -30,6 +30,10 @@ This is a repo I found which containes a web client to generate a burndown chart
 
 Travis Continuous Integration is an online web server which will automate build and test processes for free for open-source software. Travis is user friendly and quick to set up, making it perfect for a startup or private use.
 
+#### [Codecov][7]
+
+Codecov is an online code coverage report which allows the report to be displayed on a github page.
+
 
 
 [1]: https://www.gitkraken.com/git-client
@@ -38,3 +42,4 @@ Travis Continuous Integration is an online web server which will automate build 
 [4]: https://github.com/dwyl/repo-badges
 [5]: https://github.com/radekstepan/burnchart
 [6]: https://travis-ci.org/
+[7]: https://codecov.io/gh
