@@ -1,7 +1,5 @@
 # Tools
 
----
-
 ## Team Workflow
 
 #### [GitKraken Client][1]

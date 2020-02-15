@@ -1,7 +1,5 @@
 # Using Git Branches
 
----
-
 ## Git Branching Model
 
 In the git branching model, we will use branches to control the flow of the project, allowing us to safely and dynamically build a project in collaboration with each other.  
