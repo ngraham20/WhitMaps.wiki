@@ -2,7 +2,7 @@
 
 ## The Project
 
-As of now, the application is known to be an interactive Whitworth University campus map.
+As of now, the application is known to be a Whitworth University interactive campus map.
 
 Ideas to consider:
 - Importing .cal files downloaded from WU Self Service to automatically generate class lists, POI locations, and enable push notifications for when and where a student's next class is.
